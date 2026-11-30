@@ -7,7 +7,6 @@ module Day19
 
     Solves the two puzzles of day 19. 
     """
-
     function day19(input::String = readInput(19))
         blocks = split(input, "\n\n")
         paterns = [string(m.captures[1]) for m in eachmatch(r"(\w+)\,?", blocks[1])]

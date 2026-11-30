@@ -6,7 +6,6 @@
 
     Solves the two puzzles of day 04. 
     """
-
     function day04(input::String = readInput(04))
 
         s0 = 0

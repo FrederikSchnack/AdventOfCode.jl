@@ -6,7 +6,6 @@ module Day05
 
     Solves the two puzzles of day 05. 
     """
-
     function day05(input::String = readInput(05))
         orders, updates = split(input, "\n\n")
 

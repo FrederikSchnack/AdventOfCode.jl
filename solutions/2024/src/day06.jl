@@ -6,7 +6,6 @@ module Day06
 
     Solves the two puzzles of day 06. 
     """
-
     function day06(input::String = readInput(06))
         lines = split(input)
         grid = [lines[i][j] for i in eachindex(lines), j in eachindex(lines[1])]

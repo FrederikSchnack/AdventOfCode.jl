@@ -6,13 +6,11 @@ module Day17
 
     Solves the two puzzles of day 17. 
     """
-
     function day17(input::String = readInput(17))
         lines = split(input, "\n\n")
         reg = r"""Register A: (\d+)
                 Register B: (\d+)
                 Register C: (\d+)"""
-
         register = parse.(Int, match(reg, lines[1]))
         program = [parse(Int, m.captures[1]) for m in eachmatch(r"(\d+)", lines[2])]
 

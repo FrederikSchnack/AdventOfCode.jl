@@ -6,7 +6,6 @@ module Day13
 
     Solves the two puzzles of day 13. 
     """
-
     function day13(input::String = readInput(13))
         blocks = split(input, "\n\n")
 

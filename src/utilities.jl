@@ -107,7 +107,6 @@ function create_files(day::Int, year::Int)
 
         Solves the two puzzles of day $d. 
         \"""
-
         function day$d(input::String = readInput($d))
 
         end

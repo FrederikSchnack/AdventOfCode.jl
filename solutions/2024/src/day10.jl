@@ -6,7 +6,6 @@ module Day10
 
     Solves the two puzzles of day 10. 
     """
-
     function day10(input::String = readInput(10))
         lines = split(input)
         grid = [parse(Int, lines[i][j]) for i in eachindex(lines), j in eachindex(lines[1])]

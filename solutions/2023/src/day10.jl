@@ -6,7 +6,6 @@ module Day10
 
     Solves the two puzzles of day 10. 
     """
-    
     const directions = Dict(
         '|' => (CartesianIndex(0, -1), CartesianIndex(0, 1)),
         '-' => (CartesianIndex(-1, 0), CartesianIndex(1, 0)),

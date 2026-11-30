@@ -7,7 +7,6 @@ module Day21
 
     Solves the two puzzles of day 21. 
     """
-
     struct keypad
         grid::Matrix{Char}
         coords::Dict{Char, CartesianIndex{2}}

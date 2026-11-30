@@ -6,7 +6,6 @@ module Day07
 
     Solves the two puzzles of day 07. 
     """
-
     function day07(input::String = readInput(07))
         lines = split(input, "\n")
 

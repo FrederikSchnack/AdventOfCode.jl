@@ -6,7 +6,6 @@ module Day08
 
     Solves the two puzzles of day 08. 
     """
-
     function day08(input::String = readInput(08))
         lines = split(input)
         grid = [lines[i][j] for i in eachindex(lines), j in eachindex(lines[1])]

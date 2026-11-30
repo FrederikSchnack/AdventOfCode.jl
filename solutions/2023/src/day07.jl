@@ -7,7 +7,6 @@ module Day07
 
     Solves the two puzzles of day 07. 
     """
-
     struct Hand
         cards::AbstractString
         bid::Int

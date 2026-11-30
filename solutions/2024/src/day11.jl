@@ -6,8 +6,6 @@ module Day11
 
     Solves the two puzzles of day 11. 
     """
-
-
     function day11(input::String = readInput(11))
         stones = Dict(parse(Int, x) => 1 for x in split(input))
 

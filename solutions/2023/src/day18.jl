@@ -6,7 +6,6 @@ module Day18
 
     Solves the two puzzles of day 18. 
     """
-
     function day18(input::String = readInput(18))
 
         ar_0 = 0

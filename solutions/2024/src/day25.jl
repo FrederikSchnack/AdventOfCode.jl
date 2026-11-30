@@ -6,7 +6,6 @@ module Day25
 
     Solves the two puzzles of day 25. 
     """
-
     function day25(input::String = readInput(25))
         
         keys = Vector{Int}[]

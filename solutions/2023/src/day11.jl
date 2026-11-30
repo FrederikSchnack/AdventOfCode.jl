@@ -6,7 +6,6 @@ module Day11
 
     Solves the two puzzles of day 11. 
     """
-
     function day11(input::String = readInput(11))
         lines = split(input, "\n")
         n = length(lines[1])

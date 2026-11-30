@@ -6,7 +6,6 @@ module Day06
 
     Solves the two puzzles of day 06. 
     """
-
     function day06(input::String = readInput(06))
         lines = split(input, "\n")
         instructions = [a.captures[1] for a in eachmatch(r"(\*|\+)", lines[end])]

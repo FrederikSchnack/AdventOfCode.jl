@@ -6,7 +6,6 @@ module Day15
 
     Solves the two puzzles of day 15. 
     """
-
     function day15(input::String = readInput(15))
         wh, op = split(input, "\n\n")
         lines = split(wh)

@@ -6,7 +6,6 @@ module Day24
 
     Solves the two puzzles of day 24. 
     """
-
     function day24(input::String = readInput(24))
         initial, ops = split(input, "\n\n")
         

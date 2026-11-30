@@ -7,7 +7,6 @@ module Day17
 
     Solves the two puzzles of day 17. 
     """
-
     function day17(input::String = readInput(17))
         heat = Dict{CartesianIndex{2}, Int}()
 

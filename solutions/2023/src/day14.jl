@@ -6,7 +6,6 @@ module Day14
 
     Solves the two puzzles of day 14. 
     """
-
     function day14(input::String = readInput(14))
         lines = split(input, "\n")
         n = length(lines)

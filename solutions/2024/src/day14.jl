@@ -6,7 +6,6 @@ module Day14
 
     Solves the two puzzles of day 14. 
     """
-
     function day14(input::String = readInput(14))
         r = r"p=(\d+),(\d+) v=(\-?\d+),(\-?\d+)"
 

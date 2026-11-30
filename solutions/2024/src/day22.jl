@@ -6,7 +6,6 @@ module Day22
 
     Solves the two puzzles of day 22. 
     """
-
     function day22(input::String = readInput(22))
         s0 = 0
         n = 2000

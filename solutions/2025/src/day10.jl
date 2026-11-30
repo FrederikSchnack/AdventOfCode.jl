@@ -6,7 +6,6 @@ module Day10
 
     Solves the two puzzles of day 10. 
     """
-
     function day10(input::String = readInput(10))
         
         s0 = 0

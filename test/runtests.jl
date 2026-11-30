@@ -20,3 +20,7 @@ end
 @testset "2025" begin
     include("../solutions/2025/test/runtests.jl")
 end
+
+@testset "2026" begin
+    include("../solutions/2026/test/runtests.jl")
+end

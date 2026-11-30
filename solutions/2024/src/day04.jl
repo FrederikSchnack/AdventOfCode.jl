@@ -6,7 +6,6 @@ module Day04
 
     Solves the two puzzles of day 04. 
     """
-
     function day04(input::String = readInput(04))
         lines = split(input, "\n")
         n = length(lines)

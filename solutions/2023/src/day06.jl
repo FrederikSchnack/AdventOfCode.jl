@@ -6,7 +6,6 @@
 
     Solves the two puzzles of day 06. 
     """
-
     function day06(input::String = readInput(06))
         lines = split(input, "\n")
         r = r"(\d+)"

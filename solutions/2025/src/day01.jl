@@ -6,7 +6,6 @@ module Day01
 
     Solves the two puzzles of day 01. 
     """
-
     function day01(input::String = readInput(01))
 
         p = 50 

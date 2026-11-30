@@ -6,7 +6,6 @@ module Day12
 
     Solves the two puzzles of day 12. 
     """
-
     function day12(input::String = readInput(12))
         lines = split(input)
         grid = [lines[i][j] for i in eachindex(lines), j in eachindex(lines[1])]

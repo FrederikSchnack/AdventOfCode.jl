@@ -6,7 +6,6 @@ module Day09
 
     Solves the two puzzles of day 09. 
     """
-
     function day09(input::String = readInput(09))
         disk =  [parse(Int, m) for m in input]
 

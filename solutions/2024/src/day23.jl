@@ -6,7 +6,6 @@ module Day23
 
     Solves the two puzzles of day 23. 
     """
-
     function day23(input::String = readInput(23))
 
         connections = Dict{String, Set{String}}()

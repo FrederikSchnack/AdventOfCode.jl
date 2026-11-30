@@ -6,7 +6,6 @@ module Day16
 
     Solves the two puzzles of day 16. 
     """
-
     function day16(input::String = readInput(16))
         lines = split(input, "\n")
         energized = Dict{CartesianIndex{2}, Set{CartesianIndex{2}}}(CartesianIndex(1,1) => Set{CartesianIndex{2}}([CartesianIndex(1,0)]))

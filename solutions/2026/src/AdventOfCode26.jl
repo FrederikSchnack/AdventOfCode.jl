@@ -8,7 +8,7 @@ module AdventOfCode26
     readInput(day::Int) = AdventOfCode.readInput(day, year)
     export readInput
 
-    solvedDays = [1]
+    solvedDays = [1, 2]
 
     # Include the source files:
     for day in solvedDays

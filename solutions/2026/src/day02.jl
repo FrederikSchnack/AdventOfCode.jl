@@ -23,17 +23,17 @@ module Day02
         while !isempty(counter)
             next = pos
 
-            for _ in 1:6
+            while true
                 haskey(counter, next) && break
                 next = prev(next)
             end
+
             s1 += dist(pos, next)+6*(pop!(counter, next)-1)
 
             pos = next 
         end
 
         return [s0, s1]
-
     end
 
     const way = "roygbv"

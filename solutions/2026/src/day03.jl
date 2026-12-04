@@ -8,29 +8,27 @@ module Day03
     """
     function day03(input::String = readInput(03))
 
-        forest = Vector{Complex{Int}}()
+        forest = Set{Complex{Int}}()
         n = fill_forest(forest, input)
         
         s0 = 0
         s1 = 0
-
-        while !isempty(forest)
-            a = popfirst!(forest)
             
-            for b in forest
-                d = b-a
-                (abs(d) > n) && continue
+        for a=forest, b=forest
+            (a == b) && continue
 
+            d = b-a
+            (abs(d) > n) && continue
+            !(d.re > 0 && d.im >= 0) && continue
 
+            if a + im*d in forest
                 if b + im*d in forest
-                    if a + im*d in forest
-                        
-                        d.im == 0 ?  (s0 += 1) : (s1 += 1)
+                    
+                    d.im == 0 ?  (s0 += 1) : (s1 += 1)
 
-                        continue
-                    end
                 end
             end
+
         end
 
         return [s0, s0+s1]

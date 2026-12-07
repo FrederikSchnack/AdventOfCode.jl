@@ -15,3 +15,15 @@ end
 @testset "Day 04" begin
     @test AdventOfCode26.Day04.day04() == [8023, 1524]
 end
+
+@testset "Day 05" begin
+    @test AdventOfCode26.Day05.day05() == [23672, 40676585]
+end
+
+@testset "Day 06" begin
+    @test AdventOfCode26.Day06.day06() == [1625, (27, 54)]
+end
+
+@testset "Day 07" begin
+    @test AdventOfCode26.Day07.day07() == [(12663, 19080), (17132,18989)]
+end

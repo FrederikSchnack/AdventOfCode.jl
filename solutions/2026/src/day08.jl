@@ -1,6 +1,5 @@
 module Day08
     using ..AdventOfCode26
-    using Memoize
 
     """
         day08()

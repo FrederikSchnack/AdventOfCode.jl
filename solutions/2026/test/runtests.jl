@@ -31,3 +31,7 @@ end
 @testset "Day 08" begin
     @test AdventOfCode26.Day08.day08() == ["sgpnwrsgjdgpdrsg", "wrrdpgjdnwgsgjdn"]
 end
+
+@testset "Day 09" begin
+    @test AdventOfCode26.Day09.day09() == [7942478303, 8743376654]
+end
